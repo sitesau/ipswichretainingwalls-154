@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1198,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-154",
+  "project": "retaining-wall-construction-ipswich-e4d1c0dbb6ff6511abb625ce5c7",
+  "parent_t1_ref": "ipswichretainingwalls-005",
+  "node_role": "buffer",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall construction ipswich",
+  "intended_url": "https://sitesau.github.io/ipswichretainingwalls-154/",
+  "tier": "T2",
+  "writeback_nonce": "d48c383898e4bce4",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/retaining-wall-construction-ipswich/",
+      "anchor": "a guide to retaining wall construction ipswich",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
